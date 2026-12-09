@@ -16,6 +16,14 @@ I build and operate web platforms end to end, do security reviews, and design se
 | [IpChangerDO](https://github.com/geko96/IpChangerDO) | Dynamic DNS updater: keeps a DigitalOcean DNS record pointing at your current public IP. | JavaScript, Node.js |
 | [Marlin](https://github.com/geko96/Marlin) | Fork of [MarlinFirmware/Marlin](https://github.com/MarlinFirmware/Marlin), the 3D printer firmware. | C++ |
 
+### DroneControl in action
+
+[![DroneControl flying a simulated scan mission over 3D terrain](assets/dronecontrol.gif)](assets/dronecontrol.mp4)
+
+Sped-up preview of a simulated scan mission — click it for the [full demo video](assets/dronecontrol.mp4).
+
+![DroneControl dashboard: 3D terrain view of Alpa Corral with telemetry and sensor panels](assets/dronecontrol.jpg)
+
 ## Contact
 
 - 🌐 [geko.com.ar](https://geko.com.ar)
